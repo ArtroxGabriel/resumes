@@ -2,7 +2,7 @@
 cv:
   name: Antonio Gabriel Carmo Rego
   headline: Engenheiro de Software Full-Stack
-  location: Fortaleza, CE
+  location: Fortaleza, CE, Brasil
   email: antgabriel.dev@gmail.com
   phone: "+55 (85) 98951-1803"
   social_networks:
@@ -11,79 +11,72 @@ cv:
     - network: GitHub
       username: ArtroxGabriel
   sections:
-    perfil:
-      - "Engenheiro de Software com 3+ anos de experiência no desenvolvimento de arquiteturas full-stack escaláveis, tendo implementado micro-frontends modulares e sistemas backend robustos. Expertise comprovada em alcançar 70% de cobertura de testes unitários, otimizar plataformas de dados em larga escala e liderar equipes de projetos com entregas contínuas utilizando Docker e AWS."
-    experiencia_profissional:
+    resumo:
+      - "Engenheiro de Software Full-Stack com 3+ anos de experiência no desenvolvimento de aplicações web escaláveis, APIs RESTful e micro-frontends modulares utilizando Java (Spring Boot), Go, TypeScript, Angular e React/Next.js. Histórico comprovado de elevar a cobertura de testes unitários de 0% para 70%, mitigar vulnerabilidades de segurança (OWASP/CVEs), otimizar renderização client-side para grandes volumes de dados e atuar em equipes ágeis (Scrum) com Docker e AWS."
+    "Experiência Profissional":
       - company: GREat (Grupo de Redes de Computadores, Engenharia de Software e Sistemas)
-        position: Engenheiro de software Pleno
+        position: Engenheiro de Software Pleno
         location: Fortaleza, Brasil
         start_date: 2026-05
         end_date: present
         highlights:
-          - "Atuei em conjunto com a equipe de arquitetura no planejamento e estruturação de APIs RESTful escaláveis utilizando Spring Boot Java"
-          - "Realizei revisões e auditorias abrangentes de segurança em projeto em andamento, identificando e mitigando vulnerabilidades críticas"
-          - "Propus e liderei a reformulação estrutural e arquitetural do projeto, aprimorando a modularidade, segurança e manutenibilidade do backend"
+          - "Arquiteta APIs RESTful em camadas com Spring Boot (30+ endpoints planejados) para uma plataforma geoespacial multi-tenant de abrangência nacional."
+          - "Conduz auditorias de segurança em serviços backend ativos, identificando e mitigando ~10 falhas de autenticação, vulnerabilidades OWASP e CVEs de dependências."
+          - "Refatora uma base multi-módulo Spring Boot fortemente acoplada para camadas limpas (controller-service-repository), reduzindo complexidade arquitetural para acelerar entregas de MVP e manutenibilidade."
 
       - company: GREat (Grupo de Redes de Computadores, Engenharia de Software e Sistemas)
-        position: Engenheiro de software júnior
+        position: Engenheiro de Software Júnior
         location: Fortaleza, Brasil
         start_date: 2025-06
         end_date: 2026-04
         highlights:
-          - "Implementei micro-frontend modular com Angular e TypeScript, integrando tecnicamente ao Shell MFE e garantindo arquitetura escalável para expansão futura do sistema"
-          - "Desenvolvi suíte completa de testes unitários com Jest, alcançando 70% de cobertura de código e reduzindo bugs em produção"
-          - "Otimizei performance no carregamento e exibição de grandes volumes de dados no frontend, melhorando significativamente a fluidez da interface e experiência do usuário"
-          - "Sustentei e evoluí aplicações baseadas em Angular, adicionando novas funcionalidades seguindo padrões de arquitetura modernos"
+          - "Desenvolveu do zero um micro-frontend modular em Angular e TypeScript, integrando-o ao Shell MFE principal para viabilizar evolução independente entre times."
+          - "Implementou suíte de testes unitários com Jest elevando a cobertura do módulo de 0% para 70%, antecipando regressões e reduzindo defeitos em produção."
+          - "Eliminou travamentos de interface no carregamento client-side de planilhas Excel com milhares de linhas (sem paginação no backend) utilizando Angular @defer, lazy loading e processamento assíncrono não bloqueante."
 
       - company: Golden Cloud Technology
-        position: Engenheiro de software júnior
+        position: Engenheiro de Software Júnior
         location: Fortaleza, Brasil
         start_date: 2025-01
         end_date: 2025-06
         highlights:
-          - "Desenvolvi plataforma full-stack escalável utilizando Next.js e Go, implementando arquitetura web moderna com foco em performance e manutenibilidade"
-          - "Implementei sistema robusto de controle de permissões no backend com Casbin e autenticação segura no frontend com NextAuth, garantindo proteção de dados e gerenciamento eficaz de acessos"
+          - "Desenvolveu plataforma SaaS multi-perfil em Next.js e Go para o Conselho Estadual de Educação do Ceará (CEE), digitalizando fluxos operacionais e relatórios para Fortaleza e todo o Estado."
+          - "Implementou controle de acesso granular (RBAC) no backend em Go com Casbin e autenticação segura no frontend com NextAuth para proteção de dados entre múltiplos perfis."
 
       - company: GREat (Grupo de Redes de Computadores, Engenharia de Software e Sistemas)
-        position: Desenvolvedor Full Stack
+        position: Desenvolvedor Full-Stack
         location: Fortaleza, Brasil
         start_date: 2023-09
         end_date: 2024-12
         highlights:
-          - "Construí plataforma de análise de Big Data com Java, TypeScript e PostgreSQL, desenvolvendo API RESTful com Spring Boot, testes automatizados com JUnit e documentação OpenAPI completa"
-          - "Desenvolvi interface web moderna e responsiva com React.js, Material UI e Redux, integrando visualização de dados complexos com experiência de usuário otimizada"
-          - "Implementei funções serverless com Python para AWS Lambda, permitindo processamento eficiente e escalável de dados em nuvem com redução de custos operacionais"
-          - "Orquestrei deploy automatizado de plataforma e API utilizando Docker e Railway, garantindo entregas contínuas, confiáveis e rollback facilitado"
-          - "Mantive e evoluí aplicação D-CREA com AngularJS, Node.js e MongoDB, corrigindo bugs críticos e eliminando erros que impactavam a experiência do usuário"
+          - "Construiu plataforma municipal de análise de Big Data (Java, Spring Boot, PostgreSQL, React.js, Material UI, Redux) integrando dados de 2 secretarias de Fortaleza com análises customizadas, RBAC, testes JUnit e documentação OpenAPI."
+          - "Desenvolveu função serverless em Go no AWS Lambda para automatizar geração de insights e relatórios customizados, reduzindo esforço manual e custos de computação em nuvem."
+          - "Automatizou deploys com Docker e Railway para entregas contínuas com rollback rápido e corrigiu bugs críticos no sistema legado D-CREA (AngularJS, Node.js, MongoDB)."
+
       - company: CEOS Jr
-        position: Desenvolvedor Full Stack e Gerente de Projeto
+        position: Desenvolvedor Full-Stack e Gerente de Projetos
         location: Fortaleza, Brasil
         start_date: 2023-04
         end_date: 2024-04
         highlights:
-          - "Desenvolvi e entreguei aplicações web completas com Next.js, React, Node.js e Go para clientes reais em diversos setores, atendendo requisitos específicos de negócio"
-          - "Gerenciei como Project Manager o desenvolvimento do Atlas, aplicação de gestão interna construída com Next.js e Go, coordenando equipe e garantindo entregas dentro do prazo"
-          - "Liderei o setor administrativo-financeiro, gerenciando organização orçamentária, alocação de recursos e planejamento financeiro da empresa júnior"
-    educacao:
-      - institution: Universidade Federal do Ceará
+          - "Entregou aplicações web completas (Next.js, React, Node.js, Go) para clientes externos e liderou com Scrum o projeto interno Atlas (Next.js e Go), capacitando membros em desenvolvimento e processos ágeis."
+          - "Liderou a diretoria administrativo-financeira, gerenciando orçamento, alocação de recursos e planejamento financeiro da empresa júnior."
+    "Educação":
+      - institution: Universidade Federal do Ceará (UFC)
         area: Ciência da Computação
-        degree: Bacharel
+        degree: Bacharelado
         location: Fortaleza, Brasil
         start_date: 2022
         end_date: 2026
-      - institution: EEEP Edson Queiroz
-        area: Tecnologia da Informação
-        degree: Técnico
-        location: Cascavel, Brasil
-        start_date: 2019
-        end_date: 2021
-    skills:
+    habilidades:
       - label: Linguagens
         details: Java, Go, TypeScript, JavaScript, Python, SQL
-      - label: Frameworks
-        details: Spring Boot (3 e 4), React.js, Next.js, Node.js, go-chi, AngularJS
-      - label: Tecnologias
-        details: Docker, AWS, Git, PostgreSQL, MongoDB, JUnit, Jest, Casbin, Railway, SCRUM
+      - label: Frameworks e Bibliotecas
+        details: Spring Boot (3 e 4), Angular, React.js, Next.js, Node.js, Redux, Material UI, go-chi, AngularJS
+      - label: Arquitetura e Segurança
+        details: System Design, APIs RESTful, Micro-Frontends, Multi-Tenancy, RBAC (Casbin), NextAuth, OWASP, OpenAPI
+      - label: Nuvem, Dados e Testes
+        details: AWS (Lambda), Docker, CI/CD, PostgreSQL, MongoDB, Testes Automatizados (Jest, JUnit), Git, Railway, Agile/Scrum
 locale:
   language: portuguese
 settings:

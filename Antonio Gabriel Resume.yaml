@@ -2,7 +2,7 @@
 cv:
   name: Antonio Gabriel Carmo Rego
   headline: Full-Stack Software Engineer
-  location: Fortaleza, CE
+  location: Fortaleza, CE, Brazil
   email: antgabriel.dev@gmail.com
   phone: "+55 (85) 98951-1803"
   social_networks:
@@ -12,7 +12,7 @@ cv:
       username: ArtroxGabriel
   sections:
     summary:
-      - "Software Engineer with 3+ years of experience in developing scalable full-stack architectures, having implemented modular micro-frontends and robust backend systems. Proven expertise in achieving 70% unit test coverage, optimizing large-scale data platforms, and leading project teams with continuous delivery using Docker and AWS."
+      - "Full-Stack Software Engineer with 3+ years of experience building scalable web applications, RESTful APIs, and modular micro-frontends using Java (Spring Boot), Go, TypeScript, Angular, and React/Next.js. Track record of growing unit test coverage from 0% to 70%, hardening backend security against OWASP and CVE risks, optimizing client-side rendering for large datasets, and collaborating across Agile/Scrum teams with Docker and AWS."
     experience:
       - company: GREat (Computer Networks, Software Engineering and Systems Group)
         position: Mid-level Software Engineer
@@ -20,9 +20,9 @@ cv:
         start_date: 2026-05
         end_date: present
         highlights:
-          - "Collaborated directly with project architects to plan and design scalable RESTful APIs with Spring Boot Java"
-          - "Conducted comprehensive security reviews across ongoing services, identifying critical vulnerabilities and executing mitigation strategies"
-          - "Proposed and drove a major architectural and structural reformulation, significantly enhancing project modularity, security, and maintainability"
+          - "Architect layered Spring Boot RESTful APIs (30+ planned endpoints) for a nationwide multi-tenant geospatial platform serving users across Brazil."
+          - "Audit active backend services for security risks, identifying and mitigating ~10 authentication flaws, OWASP vulnerabilities, and dependency CVEs."
+          - "Refactor a tightly coupled multi-module Spring Boot codebase into clean controller-service-repository layers, reducing architectural complexity to accelerate MVP delivery and maintainability."
 
       - company: GREat (Computer Networks, Software Engineering and Systems Group)
         position: Junior Software Engineer
@@ -30,58 +30,53 @@ cv:
         start_date: 2025-06
         end_date: 2026-04
         highlights:
-          - "Implemented a modular micro-frontend using Angular and TypeScript, technically integrating it with the Shell MFE and ensuring a scalable architecture for future system expansion"
-          - "Developed a complete unit testing suite with Jest, reaching 70% code coverage and reducing bugs in production"
-          - "Optimized loading and rendering performance of large data volumes on the frontend, significantly improving interface fluidity and user experience"
-          - "Maintained and evolved Angular-based applications, adding new features following modern architectural patterns"
+          - "Engineered a greenfield Angular and TypeScript micro-frontend from scratch and integrated it into the host Shell MFE to support modular cross-team development."
+          - "Built a Jest unit test suite from 0% to 70% code coverage on the new module, catching regressions before release and reducing production defects."
+          - "Eliminated UI freezing when loading large Excel datasets (thousands of rows) client-side without backend pagination by applying Angular @defer, lazy loading, and non-blocking async chunking."
+
       - company: Golden Cloud Technology
         position: Junior Software Engineer
         location: Fortaleza, Brazil
         start_date: 2025-01
         end_date: 2025-06
         highlights:
-          - "Developed a scalable full-stack platform using Next.js and Go, implementing a modern web architecture focused on performance and maintainability"
-          - "Implemented a robust permission control system on the backend with Casbin and secure authentication on the frontend with NextAuth, ensuring data protection and effective access management"
+          - "Developed a multi-role SaaS platform in Next.js and Go for the Ceará State Board of Education (CEE), digitizing operational workflows and reporting across Fortaleza and the State of Ceará."
+          - "Implemented fine-grained RBAC authorization in Go with Casbin and session authentication in Next.js with NextAuth to protect sensitive multi-profile data."
+
       - company: GREat (Computer Networks, Software Engineering and Systems Group)
-        position: Full Stack Developer
+        position: Full-Stack Developer
         location: Fortaleza, Brazil
         start_date: 2023-09
         end_date: 2024-12
         highlights:
-          - "Built a Big Data analysis platform with Java, TypeScript, and PostgreSQL, developing a RESTful API with Spring Boot, automated tests with JUnit, and complete OpenAPI documentation"
-          - "Developed a modern and responsive web interface using React.js, Material UI, and Redux, integrating complex data visualization with an optimized user experience"
-          - "Implemented serverless functions with Python for AWS Lambda, enabling efficient and scalable cloud data processing while reducing operational costs"
-          - "Orchestrated automated platform and API deployment using Docker and Railway, ensuring continuous, reliable deliveries and simplified rollbacks"
-          - "Maintained and evolved the D-CREA application using AngularJS, Node.js, and MongoDB, fixing critical bugs and eliminating errors that impacted user experience"
+          - "Built a municipal Big Data analytics platform (Java, Spring Boot, PostgreSQL, React.js, Material UI, Redux) integrating datasets across 2 Fortaleza city departments with custom analytics, RBAC, JUnit tests, and OpenAPI docs."
+          - "Engineered a serverless Go AWS Lambda function to automate custom analytics and report generation, reducing manual reporting overhead and cloud compute costs."
+          - "Automated Docker and Railway deployments for repeatable releases and fast rollbacks, and resolved critical production bugs in the legacy D-CREA platform (AngularJS, Node.js, MongoDB)."
+
       - company: CEOS Jr
-        position: Full Stack Developer and Project Manager
+        position: Full-Stack Developer & Project Manager
         location: Fortaleza, Brazil
         start_date: 2023-04
         end_date: 2024-04
         highlights:
-          - "Developed and delivered complete web applications with Next.js, React, Node.js, and Go for real clients across various sectors, meeting specific business requirements"
-          - "Managed as Project Manager the development of Atlas, an internal management application built with Next.js and Go, coordinating the team and ensuring on-time delivery"
-          - "Led the administrative-financial department, managing budget organization, resource allocation, and financial planning for the junior enterprise"
+          - "Delivered full-stack web applications (Next.js, React, Node.js, Go) for external clients and led Scrum execution for Atlas, an internal Next.js and Go platform used to onboard and train junior members."
+          - "Directed the administrative-financial department, managing budgeting, resource allocation, and financial planning for the junior enterprise."
     education:
-      - institution: Federal University of Ceará
+      - institution: Federal University of Ceará (UFC)
         area: Computer Science
-        degree: Bachelor's Degree
+        degree: B.S.
         location: Fortaleza, Brazil
         start_date: 2022
         end_date: 2026
-      - institution: EEEP Edson Queiroz
-        area: Information Technology
-        degree: Technical Degree
-        location: Cascavel, Brazil
-        start_date: 2019
-        end_date: 2021
     skills:
       - label: Languages
         details: Java, Go, TypeScript, JavaScript, Python, SQL
-      - label: Frameworks
-        details: Spring Boot (3 & 4), React.js, Next.js, Node.js, go-chi, AngularJS
-      - label: Technologies
-        details: Docker, AWS, Git, PostgreSQL, MongoDB, JUnit, Jest, Casbin, Railway, SCRUM
+      - label: Frameworks & Libraries
+        details: Spring Boot (3 & 4), Angular, React.js, Next.js, Node.js, Redux, Material UI, go-chi, AngularJS
+      - label: Architecture & Security
+        details: System Design, RESTful APIs, Micro-Frontends, Multi-Tenancy, RBAC (Casbin), NextAuth, OWASP, OpenAPI
+      - label: Cloud, Data & Testing
+        details: AWS (Lambda), Docker, CI/CD, PostgreSQL, MongoDB, Automated Testing (Jest, JUnit), Git, Railway, Agile/Scrum
 locale:
   language: english
 settings:
